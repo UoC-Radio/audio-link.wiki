@@ -11,4 +11,5 @@ Here are some notes about the design & requirements of this program.
   * maybe the sender should be the server?
   * maybe the receiver should be the client?
 * maybe need some kind of negotiation for the sample rate, bitrate, channels, etc.
-  * maybe use RTSP server for that?
+  * ~~maybe use RTSP server for that?~~
+  * something simpler with protobuf perhaps (will also negotiate the ports)
